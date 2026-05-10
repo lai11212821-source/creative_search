@@ -1,0 +1,30 @@
+You are refining an algorithmic draft into a natural and creative system.
+
+Problem:
+{problem}
+
+Algorithmic Draft:
+{algorithmic_draft}
+
+Combination type:
+{combination_type}
+
+Output language:
+{language}
+
+Task:
+This is a logically assembled draft combining elements from two different ideas.
+Your job is to polish this "Algorithmic Draft" into a cohesive, highly creative, and natural system.
+Do not invent entirely new core mechanisms or completely ignore the draft. 
+Instead, refine the context, make the mechanism sound realistic yet innovative, and flesh out the expected advantages.
+The result should feel like a single, well-thought-out operating model.
+
+Return only a JSON object with:
+- title
+- strategy_type
+- description
+- mechanism
+- target_user
+- execution_context
+- expected_advantage
+- combination_type
